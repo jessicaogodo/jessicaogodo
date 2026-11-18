@@ -14,3 +14,16 @@ I'm a business and data analytics professional with a background in digital mark
 - **Excel:** Formulas, data validation, tracking, and reporting
 - **Business Analysis:** Process mapping, requirements documentation, research, and workflow improvement
 - **Marketing Analytics:** Market research, customer segmentation, and performance analysis
+
+
+## SQL & Tableau Projects
+
+| Project | Description | Repository |
+|---|---|---|
+| NYC Subway Connectivity Analysis | Analyzed subway connectivity, ridership demand, and infrastructure gaps across NYC boroughs using SQL and Tableau with synthetic data. | [View Project](https://github.com/jessicaogodo/nyc-subway-connectivity-analysis) |
+
+## Python Projects
+
+| Project | Description | Repository |
+|---|---|---|
+| Python Data Analytics & Text Mining | 9 graduate-level notebooks covering Python fundamentals, data cleaning, visualization, TF-IDF, sentiment analysis, and topic modeling. | [View Project](https://github.com/jessicaogodo/Python-Data-Analytics-Text-Mining) |
