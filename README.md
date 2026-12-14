@@ -29,3 +29,4 @@ I'm a business and data analytics professional with a background in digital mark
 |---|---|---|
 | Python Data Analytics & Text Mining | 9 graduate-level notebooks covering Python fundamentals, data cleaning, visualization, TF-IDF, sentiment analysis, and topic modeling. | [View Project](https://github.com/jessicaogodo/Python-Data-Analytics-Text-Mining) |
 | Loan Default Prediction | Evaluated K-Nearest Neighbors (KNN) models to predict loan defaults, compare model performance, and assess financial risk through classification errors. | [View Project](https://github.com/jessicaogodo/loan-default-prediction-knn) |
+| Life Expectancy Classification | Compared Logistic Regression, Naive Bayes, and Decision Tree classifiers to predict life expectancy categories and evaluate model performance using accuracy, confusion matrices, and ROC-AUC. | [View Project](https://github.com/jessicaogodo/life-expectancy-classification) |
