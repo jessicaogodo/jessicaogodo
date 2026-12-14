@@ -16,11 +16,12 @@ I'm a business and data analytics professional with a background in digital mark
 - **Marketing Analytics:** Market research, customer segmentation, and performance analysis
 
 
-## SQL & Tableau Projects
+## SQL Projects
 
 | Project | Description | Repository |
 |---|---|---|
 | NYC Subway Connectivity Analysis | Analyzed subway connectivity, ridership demand, and infrastructure gaps across NYC boroughs using SQL and Tableau with synthetic data. | [View Project](https://github.com/jessicaogodo/nyc-subway-connectivity-analysis) |
+| Healthcare Data Transformation | Transformed raw healthcare data into structured reporting tables using SQL joins, window functions, aggregation, and data validation. | [View Project](https://github.com/jessicaogodo/healthcare-data-transformation-sql) |
 
 ## Python Projects
 
